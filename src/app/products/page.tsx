@@ -31,34 +31,39 @@ export default function ProductsPage() {
   }, [])
 
   return (
-    <div className="flex justify-center items-center min-h-screen bg-pink-50">
-      <Card className="w-[350px] bg-white border-pink-300 shadow-md hover:shadow-pink-200 transition-shadow">
-        <CardHeader className="text-center">
-          <CardTitle className="text-pink-600 text-xl font-bold">Agregar Producto</CardTitle>
-        </CardHeader>
+  <div className="flex justify-center items-center min-h-screen bg-pink-50 dark:bg-gray-900 transition-colors">
+  <Card className="w-[350px] bg-white dark:bg-gray-800 border-pink-300 dark:border-gray-700 shadow-md hover:shadow-pink-200 dark:hover:shadow-gray-700 transition-all">
+    <CardHeader className="text-center">
+      <CardTitle className="text-pink-600 dark:text-pink-300 text-xl font-bold">
+        Agregar Producto
+      </CardTitle>
+    </CardHeader>
 
-        <CardContent>
-          <form onSubmit={handleSubmit} className="space-y-4">
-            <div>
-              <Label htmlFor="name" className="text-pink-700 font-medium">Nombre</Label>
-              <Input
-                id="name"
-                name="name"
-                required
-                className="border-pink-300 focus:ring-pink-500 focus:border-pink-500"
-              />
-            </div>
+    <CardContent>
+      <form onSubmit={handleSubmit} className="space-y-4">
+        <div>
+          <Label htmlFor="name" className="text-pink-700 dark:text-pink-200 font-medium">
+            Nombre
+          </Label>
+          <Input
+            id="name"
+            name="name"
+            required
+            className="border-pink-300 dark:border-gray-600 focus:ring-pink-500 focus:border-pink-500 dark:bg-gray-700 dark:text-white"
+          />
 
-            <div>
-              <Label htmlFor="price" className="text-pink-700 font-medium">Precio</Label>
-              <Input
+          <Label htmlFor="name" className="text-pink-700 dark:text-pink-200 font-medium">
+           Precio
+          </Label>
+         <Input
                 id="price"
                 name="price"
                 type="number"
                 required
-                className="border-pink-300 focus:ring-pink-500 focus:border-pink-500"
-              />
-            </div>
+            className="border-pink-300 dark:border-gray-600 focus:ring-pink-500 focus:border-pink-500 dark:bg-gray-700 dark:text-white"
+          />
+        </div>
+
 
             <Button
               type="submit"
